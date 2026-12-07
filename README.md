@@ -32,7 +32,8 @@ struct mesg_buffer {
     char mesg_text[100]; 
   } message; 
 int main() 
-{ 	key_t key; 
+{
+	key_t key; 
     int msgid;
     // ftok to generate unique key 
     key = ftok("progfile", 65); 
